@@ -2,7 +2,7 @@
   "name": "template-react",
   "version": "0.1.0",
   "private": true,
-  "homepage": "http://UMSI579-Instructors.github.io/W23-PS7",
+  "homepage": "https://cassiech413.github.io/SI_579_React_App/",
   "dependencies": {
     "@testing-library/cypress": "^10.0.1",
     "@testing-library/jest-dom": "^5.16.5",
